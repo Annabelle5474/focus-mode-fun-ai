@@ -34,11 +34,12 @@ git clone YOUR_REPOSITORY_URL
 cd focus-mode-fun-ai
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create and activate a virtual environment 
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate (MAC)
+.\.venv\Scripts\Activate.ps1 (WINDOW)
 ```
 
 ### 3. Install dependencies
